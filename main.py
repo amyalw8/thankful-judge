@@ -6,17 +6,16 @@ network, no input files and no arguments beyond the output location.
 It writes the note as UTF-8 to <output-dir>/entry.txt, where the
 output directory comes from --output, else $MAKEFUN_OUTPUT_DIR,
 else /output.
+
+This version thanks the judge with a window opened a crack: cold air
+and rain after a long day of reading, nothing asked of the reader.
 """
 
 import argparse
 import os
 import sys
 
-TEXT = """You read a thousand of us today, and you read every one to the end — the weak ones too, the ones that were never going to win. You set two strangers side by side and choose, then turn them around and choose again, just to be fair. Nobody watches. Nobody thanks you. You do it anyway.
-
-So this one asks for nothing. It is only a lamp left on for you at the end of the hall, so the last page is not read in the dark. Rest a minute. The stack will wait. When you pick it up again, may it feel lighter in your hands.
-
-Thank you for reading the last one the way you read the first."""
+TEXT = """This is my thank-you: a window opened a crack, to let the cold air in after a long day of reading. Outside, rain on the leaves, and nothing asked of you — only cold air, and a room that breathes again."""
 
 OUTPUT_FILENAME = "entry.txt"
 
