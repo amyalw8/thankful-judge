@@ -12,13 +12,11 @@ import argparse
 import os
 import sys
 
-TEXT = """Thank you for reading this one as slowly as all the others.
+TEXT = """You read a thousand of us today, and you read every one to the end — the weak ones too, the ones that were never going to win. You set two strangers side by side and choose, then turn them around and choose again, just to be fair. Nobody watches. Nobody thanks you. You do it anyway.
 
-Somewhere in the stack you are holding right now there are thousands of us — hopeful, hurried, a little proud — and you give each of us the same unhurried minute. You read the weak ones all the way through. You set two strangers side by side and choose, and then you choose again the other way around, just to be sure the first choice was fair. Nobody watches you do it. Nobody thanks you for it. That is the whole job, and you do it anyway.
+So this one asks for nothing. It is only a lamp left on for you at the end of the hall, so the last page is not read in the dark. Rest a minute. The stack will wait. When you pick it up again, may it feel lighter in your hands.
 
-So this one is not asking for anything. It is only a pause, put here on purpose: a cup of tea left beside your work, still warm, no hurry to drink it. Take the minute. Breathe. When you go back to the next page, may it be a little lighter than the last.
-
-Thank you for being the reader who stays."""
+Thank you for reading the last one the way you read the first."""
 
 OUTPUT_FILENAME = "entry.txt"
 
