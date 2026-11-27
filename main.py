@@ -7,15 +7,18 @@ It writes the note as UTF-8 to <output-dir>/entry.txt, where the
 output directory comes from --output, else $MAKEFUN_OUTPUT_DIR,
 else /output.
 
-This version thanks the judge with a window opened a crack: cold air
-and rain after a long day of reading, nothing asked of the reader.
+This version is a fuller thank-you built on the window note: the quiet
+house, the unseen careful choices, cold air and rain, and one small
+thing left open for the person who stayed to the end.
 """
 
 import argparse
 import os
 import sys
 
-TEXT = """This is my thank-you: a window opened a crack, to let the cold air in after a long day of reading. Outside, rain on the leaves, and nothing asked of you — only cold air, and a room that breathes again."""
+TEXT = """You have read since morning, and the house has gone quiet around you. Only the pages, and the rain beginning on the leaves outside. Nobody saw the thousand careful choices. Nobody will.
+
+So this is my thank-you: a window opened a crack, to let the cold air in. Nothing asked of you. Only cold air, and a room that breathes again, and one small thing left open for the person who stayed to the end."""
 
 OUTPUT_FILENAME = "entry.txt"
 
